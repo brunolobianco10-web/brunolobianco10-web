@@ -1,0 +1,182 @@
+{
+  "P01": {
+    "base": [
+      "P01-D3",
+      "P01-D1",
+      "P01-D4",
+      "P01-D2"
+    ],
+    "expanded": [
+      "P01-D3",
+      "P01-D1",
+      "P01-D4",
+      "P01-D2"
+    ],
+    "query": "V17 retirada balcão Ipê Cedro exceções vales emitidos antes de 10/05/2026 remarcação 18/05/2026 alteração de balcão"
+  },
+  "P02": {
+    "base": [
+      "P02-D4",
+      "P02-D3",
+      "P05-D4",
+      "P10-D2"
+    ],
+    "expanded": [
+      "P02-D4",
+      "P02-D3",
+      "P02-D2",
+      "P04-D3"
+    ],
+    "query": "Centro Jardim das Conchas unidade JC-2 endereço localização Vila Sargaço Vila Duna"
+  },
+  "P03": {
+    "base": [
+      "P03-D2",
+      "P03-D1",
+      "P04-D1",
+      "P03-D3"
+    ],
+    "expanded": [
+      "P03-D2",
+      "P03-D1",
+      "P03-D4",
+      "P03-D3"
+    ],
+    "query": "X-391 troca de tamanho etapa TL significado regras exceções aprovação despacho registro completo"
+  },
+  "P04": {
+    "base": [
+      "P04-D2",
+      "P04-D3",
+      "P04-D1",
+      "P04-D4"
+    ],
+    "expanded": [
+      "P04-D2",
+      "P04-D3",
+      "P04-D4",
+      "P04-D1"
+    ],
+    "query": "Festival do Traço F82 quiosque Limo abatimento C7 preço cheio cadernos Ofício elegíveis estojo regulamento aditivo exceções"
+  },
+  "P05": {
+    "base": [
+      "P05-D1",
+      "P05-D4",
+      "P05-D2",
+      "P10-D3"
+    ],
+    "expanded": [
+      "P05-D1",
+      "P05-D4",
+      "P05-D2",
+      "P05-D3"
+    ],
+    "query": "catálogo de inverno regras filtro com vaga turno da tarde mesma turma vagas imediatas lista de espera exceções"
+  },
+  "P06": {
+    "base": [
+      "P06-D4",
+      "P06-D2",
+      "P02-D4",
+      "P06-D1"
+    ],
+    "expanded": [
+      "P06-D2",
+      "P06-D1",
+      "P08-D3",
+      "P08-D4"
+    ],
+    "query": "Estação Folha tabela prazo de guarda de maquetes duração tipo de armário 08 módulo L"
+  },
+  "P07": {
+    "base": [
+      "P07-D3",
+      "P07-D2",
+      "P07-D1",
+      "P05-D4"
+    ],
+    "expanded": [
+      "P07-D3",
+      "P07-D1",
+      "P07-D2",
+      "P05-D4"
+    ],
+    "query": "despacho da coordenação março encadernação edição da tarde autorizada segunda turma mantida turma única"
+  },
+  "P08": {
+    "base": [
+      "P08-D3",
+      "P08-D4",
+      "P08-D2",
+      "P06-D2"
+    ],
+    "expanded": [
+      "P08-D3",
+      "P08-D2",
+      "P08-D4",
+      "P06-D2"
+    ],
+    "query": "aplicação das tabelas 7 e 8 de entregas serviço comum margem norte sem travessia Salgueiro Pinha exceções"
+  },
+  "P09": {
+    "base": [
+      "P09-D3",
+      "P09-D2",
+      "P09-D1",
+      "P09-D4"
+    ],
+    "expanded": [
+      "P09-D3",
+      "P09-D2",
+      "P09-D4",
+      "P09-D1"
+    ],
+    "query": "Relógio de Barro edição 6 Microconto T81 Depois da Garoa abertura dos envelopes homologação resultado final retificação"
+  },
+  "P10": {
+    "base": [
+      "P10-D3",
+      "P10-D4",
+      "P01-D2",
+      "P10-D2"
+    ],
+    "expanded": [
+      "P10-D4",
+      "P10-D3",
+      "P10-D2",
+      "P10-D1"
+    ],
+    "query": "prensas contrato de locação individual plano de cobrança da fração final de hora"
+  },
+  "P11": {
+    "base": [
+      "P11-D4",
+      "P11-D1",
+      "P11-D2",
+      "P10-D1"
+    ],
+    "expanded": [
+      "P11-D4",
+      "P11-D2",
+      "P10-D1",
+      "P04-D3"
+    ],
+    "query": "regra de montagem B impressão frente e verso exemplares páginas ímpares folha em branco compartilhamento entre exemplares exceções"
+  },
+  "P12": {
+    "base": [
+      "P12-D4",
+      "P12-D1",
+      "P12-D3",
+      "P01-D1"
+    ],
+    "expanded": [
+      "P12-D4",
+      "P12-D3",
+      "P12-D2",
+      "P04-D3"
+    ],
+    "query": "Mostra de Feltro regras dos selos N e S alteração de data e horário das sessões F6 F9 exceções"
+  }
+}

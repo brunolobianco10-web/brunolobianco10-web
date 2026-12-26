@@ -1,0 +1,121 @@
+case,model,order,label,evidence
+E01,gpt-6.2-sol,F,C,D1 D3 D4
+E01,gpt-6.2-sol,R,C,D1 D3 D4
+E01,gpt-6.3-astra,F,C,D1 D3 D4
+E01,gpt-6.3-astra,R,C,D1 D3 D4
+E02,gpt-6.2-sol,F,S,D1 D3 D4
+E02,gpt-6.2-sol,R,S,D1 D3 D4
+E02,gpt-6.3-astra,F,S,D1 D3 D4
+E02,gpt-6.3-astra,R,S,D1 D3 D4
+E03,gpt-6.2-sol,F,I,D1 D2 D3
+E03,gpt-6.2-sol,R,I,D1 D2 D3
+E03,gpt-6.3-astra,F,I,D1 D2 D3
+E03,gpt-6.3-astra,R,I,D1 D2 D3
+E04,gpt-6.2-sol,F,S,D1 D2 D4
+E04,gpt-6.2-sol,R,S,D1 D2 D4
+E04,gpt-6.3-astra,F,S,D1 D2 D4
+E04,gpt-6.3-astra,R,S,D1 D2 D4
+E05,gpt-6.2-sol,F,C,D2 D3 D4
+E05,gpt-6.2-sol,R,C,D2 D3 D4
+E05,gpt-6.3-astra,F,C,D2 D3 D4
+E05,gpt-6.3-astra,R,C,D2 D3 D4
+E06,gpt-6.2-sol,F,I,D1 D2 D4
+E06,gpt-6.2-sol,R,I,D1 D2 D4
+E06,gpt-6.3-astra,F,I,D1 D2 D4
+E06,gpt-6.3-astra,R,I,D1 D2 D4
+E07,gpt-6.2-sol,F,C,D1 D2 D4
+E07,gpt-6.2-sol,R,C,D1 D2 D4
+E07,gpt-6.3-astra,F,C,D1 D2 D4
+E07,gpt-6.3-astra,R,C,D1 D2 D4
+E08,gpt-6.2-sol,F,I,D1 D3 D4
+E08,gpt-6.2-sol,R,I,D1 D3 D4
+E08,gpt-6.3-astra,F,I,D1 D3 D4
+E08,gpt-6.3-astra,R,I,D1 D3 D4
+E09,gpt-6.2-sol,F,S,D1 D2 D3 D4
+E09,gpt-6.2-sol,R,S,D1 D2 D3 D4
+E09,gpt-6.3-astra,F,S,D1 D2 D3 D4
+E09,gpt-6.3-astra,R,S,D1 D2 D3 D4
+E10,gpt-6.2-sol,F,I,D2 D3 D4
+E10,gpt-6.2-sol,R,I,D2 D3 D4
+E10,gpt-6.3-astra,F,I,D2 D3 D4
+E10,gpt-6.3-astra,R,I,D2 D3 D4
+E11,gpt-6.2-sol,F,C,D2 D3 D4
+E11,gpt-6.2-sol,R,C,D2 D3 D4
+E11,gpt-6.3-astra,F,C,D2 D3 D4
+E11,gpt-6.3-astra,R,C,D2 D3 D4
+E12,gpt-6.2-sol,F,S,D1 D2 D3
+E12,gpt-6.2-sol,R,S,D1 D2 D3
+E12,gpt-6.3-astra,F,S,D1 D2 D3
+E12,gpt-6.3-astra,R,S,D1 D2 D3
+P01,gpt-6.2-sol,F,C,D1 D2 D3
+P01,gpt-6.2-sol,R,C,D1 D2 D3
+P01,gpt-6.3-astra,F,C,D1 D2 D3
+P01,gpt-6.3-astra,R,C,D1 D2 D3
+P02,gpt-6.2-sol,F,S,D2 D3 D4
+P02,gpt-6.2-sol,R,S,D2 D3 D4
+P02,gpt-6.3-astra,F,S,D2 D3 D4
+P02,gpt-6.3-astra,R,S,D2 D3 D4
+P03,gpt-6.2-sol,F,I,D2 D4
+P03,gpt-6.2-sol,R,I,D2 D4
+P03,gpt-6.3-astra,F,I,D2 D4
+P03,gpt-6.3-astra,R,I,D2 D4
+P04,gpt-6.2-sol,F,S,D1 D2 D3 D4
+P04,gpt-6.2-sol,R,S,D1 D2 D3 D4
+P04,gpt-6.3-astra,F,S,D1 D2 D3 D4
+P04,gpt-6.3-astra,R,S,D1 D2 D3 D4
+P05,gpt-6.2-sol,F,C,D1 D2 D3 D4
+P05,gpt-6.2-sol,R,C,D1 D2 D3 D4
+P05,gpt-6.3-astra,F,C,D1 D2 D3 D4
+P05,gpt-6.3-astra,R,C,D1 D2 D3 D4
+P06,gpt-6.2-sol,F,I,D1 D2 D3 D4
+P06,gpt-6.2-sol,R,I,D1 D2 D3 D4
+P06,gpt-6.3-astra,F,I,D1 D2 D3 D4
+P06,gpt-6.3-astra,R,I,D1 D2 D3 D4
+P07,gpt-6.2-sol,F,I,D1 D2 D3
+P07,gpt-6.2-sol,R,I,D1 D2 D3
+P07,gpt-6.3-astra,F,I,D1 D2 D3
+P07,gpt-6.3-astra,R,I,D1 D2 D3
+P08,gpt-6.2-sol,F,C,D1 D2 D4
+P08,gpt-6.2-sol,R,C,D1 D2 D4
+P08,gpt-6.3-astra,F,C,D1 D2 D4
+P08,gpt-6.3-astra,R,C,D1 D2 D4
+P09,gpt-6.2-sol,F,S,D2 D4
+P09,gpt-6.2-sol,R,S,D3 D4
+P09,gpt-6.3-astra,F,S,D3 D4
+P09,gpt-6.3-astra,R,S,D3 D4
+P10,gpt-6.2-sol,F,I,D1 D3 D4
+P10,gpt-6.2-sol,R,I,D1 D3 D4
+P10,gpt-6.3-astra,F,I,D1 D3 D4
+P10,gpt-6.3-astra,R,I,D1 D3 D4
+P11,gpt-6.2-sol,F,S,D1 D3 D4
+P11,gpt-6.2-sol,R,S,D1 D3 D4
+P11,gpt-6.3-astra,F,S,D1 D3 D4
+P11,gpt-6.3-astra,R,S,D1 D3 D4
+P12,gpt-6.2-sol,F,C,D2 D3 D4
+P12,gpt-6.2-sol,R,C,D2 D3 D4
+P12,gpt-6.3-astra,F,C,D2 D3 D4
+P12,gpt-6.3-astra,R,C,D2 D3 D4
+V01,gpt-6.2-sol,F,C,D1 D3
+V01,gpt-6.2-sol,R,C,D1 D3
+V01,gpt-6.3-astra,F,C,D1 D3
+V01,gpt-6.3-astra,R,C,D1 D3
+V02,gpt-6.2-sol,F,S,D1 D3
+V02,gpt-6.2-sol,R,S,D1 D3
+V02,gpt-6.3-astra,F,S,D1 D3
+V02,gpt-6.3-astra,R,S,D1 D3
+V03,gpt-6.2-sol,F,I,D2 D3
+V03,gpt-6.2-sol,R,I,D2 D3
+V03,gpt-6.3-astra,F,I,D2 D3
+V03,gpt-6.3-astra,R,I,D2 D3
+V04,gpt-6.2-sol,F,S,D3 D4
+V04,gpt-6.2-sol,R,S,D3 D4
+V04,gpt-6.3-astra,F,S,D3 D4
+V04,gpt-6.3-astra,R,S,D3 D4
+V05,gpt-6.2-sol,F,C,D1 D2
+V05,gpt-6.2-sol,R,C,D1 D2
+V05,gpt-6.3-astra,F,C,D1 D2
+V05,gpt-6.3-astra,R,C,D1 D2
+V06,gpt-6.2-sol,F,I,D1 D4
+V06,gpt-6.2-sol,R,I,D1 D4
+V06,gpt-6.3-astra,F,I,D1 D4
+V06,gpt-6.3-astra,R,I,D1 D4

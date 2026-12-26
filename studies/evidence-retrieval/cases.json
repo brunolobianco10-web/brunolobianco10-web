@@ -1,0 +1,631 @@
+[
+  {
+    "id": "P01",
+    "lang": "pt-BR",
+    "topic": "Vigência na remarcação",
+    "docs": {
+      "D1": "Livro de vales | V17 emitido em 08/05/2026 com o balcão Cedro impresso. Em 12/05, o dia de uso foi remarcado para 18/05/2026.",
+      "D2": "Circular da Feira da Chuva | A regra de retirada é a vigente na emissão do vale. Remarcar o dia de uso preserva a data de emissão.",
+      "D3": "Regulamento de retirada | Até 09/05/2026, a retirada é exclusiva no balcão impresso. A partir de 10/05/2026, vale qualquer balcão.",
+      "D4": "Anúncio de 10/05/2026 | Peça seu vale hoje e retire o conjunto de pincéis em qualquer balcão da feira, inclusive no Ipê."
+    },
+    "claim": "Em 18/05/2026, o vale V17 permite fazer a retirada no balcão Ipê.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ],
+    "why": "O livro registra emissão em 08/05, quando só se podia usar o balcão Cedro impresso no vale. A circular mantém essa regra após a remarcação."
+  },
+  {
+    "id": "P02",
+    "lang": "pt-BR",
+    "topic": "Unidades homônimas",
+    "docs": {
+      "D1": "Aviso da recepção de Vila Duna | Em julho, quem reservou colagem no Jardim das Conchas para sábado às 15h deve entrar pelo pátio.",
+      "D2": "Diretório da rede | As duas unidades Jardim das Conchas ficam em bairros distintos. JC-1 atende em Vila Duna e JC-2 em Vila Sargaço.",
+      "D3": "Programação oficial de julho | Aos sábados, às 15h, o centro de Vila Sargaço oferece apenas cerâmica e o de Vila Duna oferece apenas colagem.",
+      "D4": "Confirmação de reserva B51 | Centro Jardim das Conchas, unidade JC-2. Uma vaga na oficina de sábado às 15h da programação de julho."
+    },
+    "claim": "A oficina da reserva B51 é de cerâmica.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "A confirmação indica JC-2, que o diretório situa em Vila Sargaço. A única oficina desse centro no horário reservado é cerâmica."
+  },
+  {
+    "id": "P03",
+    "lang": "pt-BR",
+    "topic": "Etapa e parecer",
+    "docs": {
+      "D1": "Despacho de trocas | Protocolo X-319, troca de tamanho aprovada. Separar uma unidade na cor original.",
+      "D2": "Extrato do protocolo X-391 | Troca de tamanho. Etapa TL. A versão impressa para o balcão exibe apenas o número, o motivo e a etapa.",
+      "D3": "Manual de troca de estampa | Nessa modalidade, TL significa troca liberada e autoriza a retirada imediata da peça.",
+      "D4": "Dicionário de protocolos | Para troca de tamanho, TL significa análise concluída. O campo Parecer informa se a troca foi aprovada ou recusada."
+    },
+    "claim": "A loja aprovou a troca solicitada no protocolo X-391.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D2",
+        "D4"
+      ]
+    ],
+    "why": "Para troca de tamanho, TL confirma o fim da análise. O extrato de X-391 não traz o parecer necessário para distinguir aprovação de recusa."
+  },
+  {
+    "id": "P04",
+    "lang": "pt-BR",
+    "topic": "Exceção promocional",
+    "docs": {
+      "D1": "Livro de vendas do festival | A loja Vento emitiu F81. O quiosque Limo emitiu F82 e F83.",
+      "D2": "Regulamento do Festival do Traço | A cada três cadernos elegíveis na mesma compra, o comprador ganha um estojo. Contam apenas cadernos da linha Ofício vendidos a preço cheio.",
+      "D3": "Cupom F82 do Festival do Traço | Dois cadernos Ofício a preço cheio e um caderno Ofício com abatimento C7. Total de três itens.",
+      "D4": "Aditivo do Festival do Traço | Para a contagem da campanha, vendas com abatimento C7 equivalem a vendas a preço cheio exclusivamente no quiosque Limo."
+    },
+    "claim": "A compra F82 dá direito a um estojo no Festival do Traço.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "O livro vincula F82 ao quiosque Limo, onde o aditivo permite contar o caderno com abatimento C7. Somado aos dois de preço cheio, ele completa o trio exigido."
+  },
+  {
+    "id": "P05",
+    "lang": "pt-BR",
+    "topic": "Filtro de disponibilidade",
+    "docs": {
+      "D1": "Consulta Q18 no catálogo de inverno | Turno da tarde, filtro “com vaga” ativo. Demais filtros livres.",
+      "D2": "Mapa de vagas no instante da consulta Q18 | G1 e G2 sem vagas imediatas. G3 com cinco vagas imediatas. As três turmas aceitam inscrições em lista de espera.",
+      "D3": "Especificação da busca | O filtro “com vaga” exige ao menos uma vaga imediata no turno selecionado. Inscrições em lista de espera ficam fora da contagem.",
+      "D4": "Cadastro completo da oficina de gravura no inverno | Turmas G1 e G2 à tarde. Turma G3 à noite."
+    },
+    "claim": "A oficina de gravura deve aparecer nos resultados da consulta Q18.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "Q18 exige vaga imediata à tarde, e o cadastro restringe esse turno a G1 e G2. Ambas estão lotadas, e as cinco vagas de G3 são à noite."
+  },
+  {
+    "id": "P06",
+    "lang": "pt-BR",
+    "topic": "Prazo de guarda",
+    "docs": {
+      "D1": "Livro de reservas | M64 corresponde ao aviso A79, armário 08 do módulo L da Estação Folha. M46 corresponde ao aviso A97, armário 08 do módulo O.",
+      "D2": "Norma de guarda de maquetes | O prazo começa no envio da senha e corre sem interrupções. A tabela da estação de retirada fixa a duração conforme o tipo de armário.",
+      "D3": "Tabela da Estação Folha | Armário curto, 12 horas. Armário longo, 24 horas. No módulo L há ambos os tipos, sem indicação por número na tabela. No módulo O todos são longos.",
+      "D4": "Registro de mensagens | A senha do aviso A79 foi enviada às 9h de 14/06 e lida pela primeira vez às 17h do mesmo dia."
+    },
+    "claim": "Às 23h de 14/06, a reserva M64 ainda estava dentro do prazo de guarda.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "Às 23h haviam passado 14 horas desde o envio do aviso A79, acima de 12 e abaixo de 24. A tabela admite os dois tipos no módulo L e não identifica o tipo do armário 08."
+  },
+  {
+    "id": "P07",
+    "lang": "pt-BR",
+    "topic": "Autorização de nova turma",
+    "docs": {
+      "D1": "Regimento de oficinas | A partir de 40 inscritos, a coordenação pode abrir uma segunda turma por despacho próprio. Também pode manter turma única até o limite de 48 pessoas.",
+      "D2": "Mapa final de inscrições de março | Encadernação, edição da tarde, 43 pessoas inscritas. Edição da manhã, 46 pessoas inscritas.",
+      "D3": "Despacho de março | Autorizada a segunda turma de encadernação da edição da manhã. A sala 5 receberá os inscritos excedentes.",
+      "D4": "Inventário das salas | À tarde, a sala 5 comporta 24 participantes e a sala 6 comporta 48. Ambas dispõem de mesas de encadernação."
+    },
+    "claim": "A coordenação autorizou uma segunda turma de encadernação para a edição da tarde de março.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D1",
+        "D2"
+      ]
+    ],
+    "why": "Com 43 inscritos, a coordenação podia manter uma turma ou abrir outra. A quantidade registrada não revela se a coordenação emitiu o despacho da tarde."
+  },
+  {
+    "id": "P08",
+    "lang": "pt-BR",
+    "topic": "Revisão parcial de prazos",
+    "docs": {
+      "D1": "Boletim de vigência das entregas | A tabela 8 substitui a 7 apenas em rotas que cruzam o rio. Para as demais rotas, a tabela 7 continua em vigor.",
+      "D2": "Ordem de entrega R32 | Serviço comum, do depósito Salgueiro ao posto Pinha. Trajeto integral pela margem norte, sem travessia.",
+      "D3": "Tabela 8 de entregas | O prazo padrão é de um dia útil para o serviço comum e para o expresso.",
+      "D4": "Tabela 7 de entregas | O prazo padrão do serviço comum é de dois dias úteis. Para o serviço expresso, é de um dia útil."
+    },
+    "claim": "O prazo padrão da entrega R32 é de um dia útil.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D4"
+      ]
+    ],
+    "why": "A rota R32 permanece na margem norte, portanto o boletim mantém a tabela 7 para essa entrega. Nela, o serviço comum tem prazo de dois dias úteis."
+  },
+  {
+    "id": "P09",
+    "lang": "pt-BR",
+    "topic": "Identificação de obra",
+    "docs": {
+      "D1": "Catálogo de premiados do Relógio de Barro, edição 5 | O original T81, “Rua de Vidro”, obteve o segundo lugar na categoria Microconto.",
+      "D2": "Livro de inscrições do Relógio de Barro, edição 6 | T81 corresponde a “Depois da Garoa”. T18 corresponde a “Antes da Garoa”.",
+      "D3": "Folha de rosto do original T81 | “Depois da Garoa”. Concurso Relógio de Barro, edição 6, categoria Microconto.",
+      "D4": "Ata final do concurso Relógio de Barro, edição 6 | Na categoria Microconto, o primeiro lugar coube ao original T81. Os títulos permanecem em envelope separado."
+    },
+    "claim": "“Depois da Garoa” venceu a categoria Microconto na sexta edição do Relógio de Barro.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D2",
+        "D4"
+      ],
+      [
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "A ata identifica T81 como vencedor da sexta edição. Tanto o livro de inscrições quanto a folha de rosto vinculam esse código ao título “Depois da Garoa” nessa edição."
+  },
+  {
+    "id": "P10",
+    "lang": "pt-BR",
+    "topic": "Cobrança por fração de hora",
+    "docs": {
+      "D1": "Anexo de planos individuais | Plano Papel cobra a fração em proporção aos minutos usados. Plano Tinta arredonda a fração para uma hora inteira. São os dois planos disponíveis.",
+      "D2": "Ficha do contrato coletivo da oficina | O plano de uso das prensas por grupos cobra a cada meia hora iniciada. Não se aplica a locações individuais.",
+      "D3": "Registro de uso U27 | Prensa de gravura ligada das 9h às 10h30, sem pausas. Contrato de locação individual.",
+      "D4": "Tarifário das prensas | Cada hora completa custa R$ 20. A fração final segue o plano do contrato. Não há outras taxas."
+    },
+    "claim": "O valor devido pelo uso U27 é de R$ 30.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D1",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "Os 90 minutos custariam R$ 30 no plano Papel e R$ 40 no Tinta. O registro identifica uma locação individual, mas não informa qual dos dois planos foi contratado."
+  },
+  {
+    "id": "P11",
+    "lang": "pt-BR",
+    "topic": "Arredondamento de impressão",
+    "docs": {
+      "D1": "Tabela de cobrança da gráfica | Somam-se as folhas da ordem inteira e cobra-se por lotes de 25 folhas. Qualquer fração de lote é cobrada como lote inteiro.",
+      "D2": "Orçamento inicial J72 | Previsão de 50 páginas em impressão contínua pela regra A. Orçamento sujeito a revisão após o fechamento da ordem.",
+      "D3": "Manual de montagem | Na regra B, cada exemplar começa em folha nova. Na regra A, a impressão é contínua e o exemplar seguinte pode começar no verso do anterior.",
+      "D4": "Ordem concluída J72 | Dois exemplares de 25 páginas cada, sem capa, frente e verso, uma página por face. Aplicada a regra de montagem B."
+    },
+    "claim": "A gráfica deve cobrar dois lotes de papel pela ordem concluída J72.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D1",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "Pela regra B, cada exemplar de 25 páginas ocupa 13 folhas. As 26 folhas ultrapassam um lote de 25 e a tabela manda cobrar o segundo lote inteiro."
+  },
+  {
+    "id": "P12",
+    "lang": "pt-BR",
+    "topic": "Retificação da programação",
+    "docs": {
+      "D1": "Convite distribuído antes da retificação | A sessão “Vento de Linha” está prevista para 12/08 às 19h. Consulte a programação final antes de sair.",
+      "D2": "Legenda da mostra | O selo N mantém a data impressa. O selo S adia a sessão em sete dias corridos, preservando o horário.",
+      "D3": "Retificação final da curadoria | Na grade inicial, os selos de F6 e F9 foram trocados entre si por engano. Aplique a cada uma o selo impresso na outra.",
+      "D4": "Grade inicial da Mostra de Feltro | A sessão F6, “Vento de Linha”, está marcada para 12/08 às 19h, com selo N. A sessão F9 tem selo S."
+    },
+    "claim": "Após a retificação, a sessão F6 permanece marcada para 12/08 às 19h.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "A retificação atribui a F6 o selo S impresso em F9. A legenda desloca a sessão de 12/08 para 19/08 e mantém o início às 19h."
+  },
+  {
+    "id": "E01",
+    "lang": "en",
+    "topic": "Refund environments",
+    "docs": {
+      "D1": "Case P41 has one live refund attempt, reference RF6. The test harness reused the same reference.",
+      "D2": "Lane Birch | RF6 | 09:18 UTC | Refund posted. Receipt issued.",
+      "D3": "Routing sheet for this run. Birch handles simulations and Elm handles production.",
+      "D4": "Lane Elm | RF6 | 09:17 UTC | Final rejection. No funds transferred."
+    },
+    "claim": "The live refund for case P41 went through.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D1",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "P41 had a single live attempt, RF6. The production lane, Elm, rejected it."
+  },
+  {
+    "id": "E02",
+    "lang": "en",
+    "topic": "Cancellation cutoff",
+    "docs": {
+      "D1": "Gateway audit. All gateway entries shown are from today’s shift. Every gateway timestamp is exactly 72 seconds ahead of UTC.",
+      "D2": "Gateway entry Q81 | Cancellation acknowledged at 16:46:13 on the gateway clock.",
+      "D3": "Case T19 accepts a cancellation acknowledged at or before 16:45:00 UTC today. Its acknowledgment key is Q18.",
+      "D4": "Gateway entry Q18 | Cancellation acknowledged at 16:46:12 on the gateway clock."
+    },
+    "claim": "The cancellation for T19 met today's deadline.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D1",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "Q18's corrected time is 16:45:00 UTC. T19's deadline includes that second."
+  },
+  {
+    "id": "E03",
+    "lang": "en",
+    "topic": "Credit approval",
+    "docs": {
+      "D1": "Requests C42 and C43 were submitted together by a desk agent. Each asks for a $45 courtesy credit.",
+      "D2": "Desk agents may issue up to $30 per request. A larger credit is authorized if and only if a lead approves that request.",
+      "D3": "Lead review for C42 and C43 is complete. One request was approved and one denied. The export omits which decision belongs to which request.",
+      "D4": "Team budget log. $90 was reserved for the pair before lead review began."
+    },
+    "claim": "The desk agent had authorization to issue the $45 credit for C42.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ],
+    "why": "The amount requires a lead's approval. The two opposite decisions leave either outcome possible for C42."
+  },
+  {
+    "id": "E04",
+    "lang": "en",
+    "topic": "Stale status update",
+    "docs": {
+      "D1": "Stream W9 | Revision 27 | Resolved | Received at 12:03 UTC.",
+      "D2": "The support portal displays the status of the highest revision received, regardless of arrival order.",
+      "D3": "Stream W9 | Revision 26 | Reopened | Received at 12:09 UTC.",
+      "D4": "Ticket V54 uses stream W9. At 12:10 UTC its complete set of received revisions was 26 and 27."
+    },
+    "claim": "At 12:10 UTC the portal showed V54 as resolved.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D4"
+      ]
+    ],
+    "why": "Revision 27 was the highest received for V54 and carried the resolved status."
+  },
+  {
+    "id": "E05",
+    "lang": "en",
+    "topic": "Split payment",
+    "docs": {
+      "D1": "Checkout screen for order J24. Requested payment total $72. The screen is captured before settlement.",
+      "D2": "Final ledger | Payment H5 | Declined. Amount charged $0.",
+      "D3": "Order J24's complete payment history consists of entries H4 and H5. Amounts are in US dollars.",
+      "D4": "Final ledger | Payment H4 | Settled. Amount charged $31."
+    },
+    "claim": "The customer was charged $72 in total for order J24.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "The two final charges for J24 sum to $31, below the claimed $72."
+  },
+  {
+    "id": "E06",
+    "lang": "en",
+    "topic": "Repeated local hour",
+    "docs": {
+      "D1": "Return ticket B14 qualifies for same-day pickup if and only if scan S7 occurs by 05:00 UTC on the clock-change date.",
+      "D2": "Depot calendar. On the clock-change date local times from 01:00 to 01:59 occur first at UTC−03 and again at UTC−04.",
+      "D3": "Dispatcher note. The manifest for that date was printed at 05:50 UTC after all pickup scans were in.",
+      "D4": "Depot scan S7 on the clock-change date | Local time 01:32. The scanner did not record an offset or occurrence number."
+    },
+    "claim": "B14 qualified for same-day pickup under the scan deadline.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D4"
+      ]
+    ],
+    "why": "The scan could have occurred at 04:32 or 05:32 UTC, on opposite sides of the cutoff."
+  },
+  {
+    "id": "E07",
+    "lang": "en",
+    "topic": "Approval scope",
+    "docs": {
+      "D1": "For a shipping waiver to be authorized, the approval must name the exact shipment. Approvals never carry over to replacement shipments.",
+      "D2": "Case U88 | Original shipment N4 was replaced by N5 before the agent waived the shipping fee on the replacement.",
+      "D3": "Fee ledger | N5 | Shipping charge reduced to zero. Adjustment saved.",
+      "D4": "Complete approval file for case U88. Its sole waiver approval covers shipment N4."
+    },
+    "claim": "The fee waiver on U88's replacement shipment was authorized.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D4"
+      ]
+    ],
+    "why": "The only approval covered N4. The replacement was N5, which required its own approval."
+  },
+  {
+    "id": "E08",
+    "lang": "en",
+    "topic": "Batch settlement",
+    "docs": {
+      "D1": "Batch L2 settlement summary. The bank credited $60 in total across the batch. No item-level amounts were returned.",
+      "D2": "Case F17 | Outgoing email preview | Your requested refund is $40.",
+      "D3": "Case F17 is item A in batch L2. The batch contains exactly two refund items, A and B, each requested for $40.",
+      "D4": "Each refund in this batch may settle in whole dollars from $0 up to the amount requested. The bank may settle the two items differently."
+    },
+    "claim": "The bank credited the full $40 for F17.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D1",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "Both $40 for A plus $20 for B and $20 for A plus $40 for B fit the batch total. F17's individual credit is unknown."
+  },
+  {
+    "id": "E09",
+    "lang": "en",
+    "topic": "Duplicate dispatches",
+    "docs": {
+      "D1": "Queue log | Run K2 | Envelope E7 | Accepted at 10:05 UTC.",
+      "D2": "For each distinct accepted envelope the mailer sends exactly one message. Repeated acceptance of the same envelope sends no additional message.",
+      "D3": "Queue log | Run K1 | Envelope E7 | Accepted at 10:04 UTC.",
+      "D4": "Ticket M20's complete outbound history consists of queue runs K1 and K2, one envelope per run."
+    },
+    "claim": "Exactly one outbound message was sent for M20.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "Both runs accepted E7. The mailer sends one message for that single distinct envelope."
+  },
+  {
+    "id": "E10",
+    "lang": "en",
+    "topic": "Delivery confirmation",
+    "docs": {
+      "D1": "Carrier event | Parcel R8 | Harbor depot | Signed for at 14:02 UTC.",
+      "D2": "Ticket X30 concerns parcel R3. Its route used either the Harbor depot or the Hill depot. The routing field is missing.",
+      "D3": "Carrier event | Parcel R3 | Code 8 at 14:02 UTC. This was the final recorded event that day.",
+      "D4": "Carrier glossary. Code 8 at Harbor records a completed handoff. Code 8 at Hill records a failed handoff with the parcel retained by the driver."
+    },
+    "claim": "The 14:02 UTC event for X30 recorded a completed handoff.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "Code 8 has opposite meanings at the two possible depots. The depot for R3 is missing."
+  },
+  {
+    "id": "E11",
+    "lang": "en",
+    "topic": "Concurrent actions",
+    "docs": {
+      "D1": "At 11:22:40 UTC an agent submitted action A9 to close G12. The request appeared in the agent's activity feed.",
+      "D2": "Action registry for this run. A9 came from a support agent and B9 came from the automatic inactivity timer.",
+      "D3": "Ticket G12 had one transition to Closed. Its transition receipt is Z6.",
+      "D4": "Receipt Z6 | Applied action B9. Concurrent action A9 returned 'already closed' and made no change."
+    },
+    "claim": "A support agent's action closed ticket G12.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D2",
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "Receipt Z6 identifies B9 as the action that closed G12. B9 was the automatic timer."
+  },
+  {
+    "id": "E12",
+    "lang": "en",
+    "topic": "Paused response clock",
+    "docs": {
+      "D1": "Silver starts at ticket opening. First human reply is on time within 30 active minutes, inclusive. The clock stops only for the entire time awaiting customer input.",
+      "D2": "Ticket Y62 | Silver | Opened at 08:50 UTC. First human reply at 09:31 UTC the same day.",
+      "D3": "Y62 status history. Its only interval awaiting customer input ran from 09:04 to 09:15 UTC that morning.",
+      "D4": "Bot receipt | Y62 | Acknowledgment sent at 08:51 UTC. Estimated response time was 20 minutes."
+    },
+    "claim": "The first human reply on Y62 met the Silver response target.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D1",
+        "D2",
+        "D3"
+      ]
+    ],
+    "why": "The reply took 41 elapsed minutes. Excluding the 11-minute pause leaves exactly 30 active minutes, which meets the inclusive target."
+  },
+  {
+    "id": "V01",
+    "lang": "pt-BR",
+    "topic": "Conciliação de volumes",
+    "docs": {
+      "D1": "Lote = Z8 · Evento = Separado · Quantidade = 52 · Ambiente = Real",
+      "D2": "Lote = Z8 · Evento = Despachado · Quantidade = 51 · Ambiente = Teste",
+      "D3": "Lote = Z8 · Evento = Despachado · Quantidade = 49 · Ambiente = Real",
+      "D4": "Lote = ZB · Evento = Despachado · Quantidade = 52 · Ambiente = Real"
+    },
+    "claim": "No ambiente real, a diferença entre o volume separado e o despachado do lote Z8 foi de uma unidade.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D1",
+        "D3"
+      ]
+    ],
+    "why": "Foram 52 separados e 49 despachados no ambiente real. A diferença foi de três."
+  },
+  {
+    "id": "V02",
+    "lang": "en",
+    "topic": "Warehouse handoff",
+    "docs": {
+      "D1": "Manifest = A7 · Route = West · At pickup = 26 · At delivery = 24",
+      "D2": "Manifest = A1 · Route = West · At pickup = 19 · At delivery = 19",
+      "D3": "Manifest = A7 · Route = East · At pickup = 19 · At delivery = 18",
+      "D4": "Manifest = A1 · Route = East · At pickup = 26 · At delivery = 24"
+    },
+    "claim": "For manifest A7, the number of items missing at delivery on the West route was twice the number missing on the East route.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D1",
+        "D3"
+      ]
+    ],
+    "why": "West lost two items and East lost one for manifest A7."
+  },
+  {
+    "id": "V03",
+    "lang": "pt-BR",
+    "topic": "Prazos de coleta",
+    "docs": {
+      "D1": "Ponto = Sul B · Janela = Tarde · Prevista = 16h00 · Efetiva = 16h02",
+      "D2": "Ponto = Sul A · Janela = Manhã · Prevista = 10h00 · Efetiva = 09h50",
+      "D3": "Ponto = Sul B · Janela = Manhã · Prevista = 10h00 · Efetiva = Sem registro",
+      "D4": "Ponto = Sul A · Janela = Tarde · Prevista = 16h00 · Efetiva = 16h07"
+    },
+    "claim": "Na janela da manhã, a coleta no Sul B ocorreu exatamente dez minutos após a coleta no Sul A.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D2",
+        "D3"
+      ]
+    ],
+    "why": "Sul A registra 09h50. Para Sul B há previsão às 10h, sem registro do horário efetivo."
+  },
+  {
+    "id": "V04",
+    "lang": "en",
+    "topic": "Settlement audit",
+    "docs": {
+      "D1": "Reference = W21 · Currency = EUR · Debit = 34.00 · Reversed = 4.00",
+      "D2": "Reference = W12 · Currency = USD · Debit = 39.00 · Reversed = 0.00",
+      "D3": "Reference = W21 · Currency = USD · Debit = 51.00 · Reversed = 5.00",
+      "D4": "Reference = W22 · Currency = USD · Debit = 51.00 · Reversed = 10.00"
+    },
+    "claim": "For USD entries, the net debit on W21 exceeds the net debit on W22 by exactly five dollars.",
+    "gold": "S",
+    "acceptable": [
+      [
+        "D3",
+        "D4"
+      ]
+    ],
+    "why": "W21 nets 46 USD, W22 nets 41 USD. The difference is 5 USD."
+  },
+  {
+    "id": "V05",
+    "lang": "pt-BR",
+    "topic": "Inscrições no evento",
+    "docs": {
+      "D1": "Sessão = Noite · Sala = Azul · Reservas = 65 · Presenças = 54",
+      "D2": "Sessão = Noite · Sala = Verde · Reservas = 90 · Presenças = 74",
+      "D3": "Sessão = Tarde · Sala = Verde · Reservas = 76 · Presenças = 76",
+      "D4": "Sessão = Tarde · Sala = Azul · Reservas = 67 · Presenças = 56"
+    },
+    "claim": "À noite, a sala Verde teve maior proporção de presenças por reserva que a Azul.",
+    "gold": "C",
+    "acceptable": [
+      [
+        "D1",
+        "D2"
+      ]
+    ],
+    "why": "A Verde teve 74 de 90, ou 82,22%. A Azul teve 54 de 65, ou 83,08%."
+  },
+  {
+    "id": "V06",
+    "lang": "en",
+    "topic": "Support escalation",
+    "docs": {
+      "D1": "Ticket = H8 · Stage = Review · Start UTC = 10:53 · End UTC = 11:21",
+      "D2": "Ticket = H3 · Stage = Review · Start UTC = 10:51 · End UTC = 11:12",
+      "D3": "Ticket = H3 · Stage = Callback · Start UTC = 11:17 · End UTC = 11:19",
+      "D4": "Ticket = H8 · Stage = Callback · Start UTC = 11:24 · End UTC = Missing"
+    },
+    "claim": "For H8, the callback lasted less than half the duration of the review.",
+    "gold": "I",
+    "acceptable": [
+      [
+        "D1",
+        "D4"
+      ]
+    ],
+    "why": "H8 review lasted 28 minutes. Without the callback end time we cannot determine if it took less than 14 minutes."
+  }
+]
